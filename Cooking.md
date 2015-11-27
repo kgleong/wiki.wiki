@@ -3,6 +3,7 @@
 ## Links
 * [Common mistakes made when cooking pork chops - Bon Appetit](http://www.bonappetit.com/test-kitchen/common-mistakes/article/common-mistakes-pork-chops)
 * [Complete guide to pan seared steaks - Serious Eats](http://www.seriouseats.com/2012/12/the-food-lab-complete-guide-to-pan-seared-steaks.html)
+* [Best Salad Dressings - Rachael Ray](http://www.rachaelraymag.com/food-how-to/grocery-shopping-tips/taste-test-the-best-salad-dressings)
 
 # Favorite Products
 * **BBQ Sauce**
