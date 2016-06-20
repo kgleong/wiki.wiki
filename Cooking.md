@@ -19,7 +19,61 @@
 
 ## Dishes
 
+### Three Cheese Lasgna
+* [Reference - Epicurious](http://www.epicurious.com/recipes/food/views/three-cheese-lasagna-with-italian-sausage-3152)
+
+**Sauce Ingredients**
+* 2 bottles of [Mia's vodka spaghetti sauce](http://www.miaskitchen.com/pasta-sauce-olive-oil-vinegar/vodka-pasta-sauce/)
+* Assorted fresh vegetables (onions, squash, mushrooms, zucchini, peppers, etc.)
+* 2 lbs ground italian sausage
+
+**Other Ingredients**
+* 15 lasagna noodles (about 12 ounces)
+* 2 15-ounce containers part-skim ricotta cheese
+* 1 cup grated Parmesan cheese (about 3 ounces)
+* 4.75 cups grated mozzarella cheese (about 1 1/4 pounds)
+* 1 lb fresh spinach
+* 2 large eggs
+
+**Cooking Equipment**
+* 13 x 9 baking dish
+
+**Sauce Preparation**
+* Saute all vegetables in garlic, salt, and pepper.
+* Brown sausage with vegetables.
+* Mix vegetables and sausage into sauce in a large pot. Simmer and stir to blend flavors together.  Add salt and pepper to taste.
+
+**Noode and Ricotta Preparation**
+* Cook noodles in large pot of boiling salted water until almost tender, about 7 minutes. Drain; cover with cold water.
+* Fry spinach with garlic, salt, and pepper.
+* Combine ricotta and 3/4 cup Parmesan cheese in medium bowl. Mix in spinach. Season to taste with salt and pepper. Mix in eggs.
+* Drain pasta and pat dry.
+
+**Lasagna Assembly**
+* Spread 1/2 cup sauce over bottom of baking dish.
+* Place 5 noodles over sauce, overlapping to fit.
+* Spread half of ricotta-spinach mixture evenly over noodles.
+* Sprinkle 2 cups mozzarella cheese evenly over ricotta-spinach mixture.
+* Spoon almost half of remaining sauce over cheese, spreading with spatula to cover (sauce will be thick).
+* Repeat layering with 5 noodles
+* Top with remaining ricotta-spinach mixture
+* Sprinkle 2 cups mozzarella
+* Add almost all of remaining sauce over cheese.
+* Arrange remaining 5 noodles over sauce.
+* Spread remaining sauce over noodles.
+* Sprinkle remaining 3/4 cup mozzarella cheese and 1/4 cup Parmesan cheese evenly over lasagna.
+
+*NOTE*: (Can be prepared up to 1 day ahead. Cover tightly with plastic wrap and refrigerate.)
+
+**Cooking Instructions**
+* Preheat oven to 350°F.
+* Cover baking dish with aluminum foil.
+* Bake lasagna 40 minutes
+* Uncover and bake until hot and bubbly, about 40 minutes.
+* Let lasagna stand 15 minutes before serving.
+
 ### Mochi Rice Stuffing
+
 **Ingredients**
 
 * 1 cup mochi rice
