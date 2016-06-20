@@ -19,7 +19,7 @@
 
 ## Dishes
 
-### Three Cheese Lasgna
+### Three Cheese Lasagna
 * [Reference - Epicurious](http://www.epicurious.com/recipes/food/views/three-cheese-lasagna-with-italian-sausage-3152)
 
 **Sauce Ingredients**
