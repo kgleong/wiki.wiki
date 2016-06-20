@@ -23,7 +23,7 @@
 * [Reference - Epicurious](http://www.epicurious.com/recipes/food/views/three-cheese-lasagna-with-italian-sausage-3152)
 
 **Sauce Ingredients**
-* 2 bottles of [Mia's vodka spaghetti sauce](http://www.miaskitchen.com/pasta-sauce-olive-oil-vinegar/vodka-pasta-sauce/)
+* 2 jars of [Mia's vodka spaghetti sauce](http://www.miaskitchen.com/pasta-sauce-olive-oil-vinegar/vodka-pasta-sauce/)
 * Assorted fresh vegetables (onions, squash, mushrooms, zucchini, peppers, etc.)
 * 2 lbs ground italian sausage
 
