@@ -1,3 +1,7 @@
+## Quotes
+
+```Nonresistance, nonjudgment, and nonattachment are the three aspects of true freedom and enlightened living. - Eckhart Tolle```
+
 ## Talks
 * [This is Water - David Foster Wallace](https://vimeo.com/68855377)
   * Excerpt about awareness and the freedom of seeing different perspectives. **[Full speech here](https://www.youtube.com/watch?v=IYGaXzJGVAQ)** from the 2005 Kenyon College Commencement.
