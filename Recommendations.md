@@ -88,6 +88,8 @@ http://www.hawaiiweb.com/html/hiking/makapuu_lighthouse_trail.html
 
 ### Restaurants
 
+Listed in order of how much I like each restaurant.
+
 #### Taniokas
 
 This is my favorite eating destination on the island. The poke is amazing. Some must eats:
@@ -102,29 +104,50 @@ This place is a bit pricier than other competitors but worth it.
 
 [Yelp - Taniokas](https://www.yelp.com/biz/taniokas-seafoods-and-catering-waipahu)
 
-#### Korean Food : Sorabol
+#### Liliha Bakery
 
-http://www.yelp.com/biz/sorabol-honolulu
+Another must visit for me.
 
-#### Japanese Food: Izakaya Gaku
+The chantilly cake is to DIE for. I've been known to eat half a cake in one sitting. Make sure you try it. The coco puffs are also a favorite, though I'm a chantilly man. The other desserts are so-so. Don't bother with them in my opinion.
+
+The sweet bread french toast and loco moco is also good. Fried potato slices are also solid. The food overall is good, but it's the chantilly cake that brings me here.
+
+[Liliha Bakery](http://www.lilihabakery.com/)
+
+#### Japanese Food: Izakaya Gaku (Honolulu)
 
 Pricey and popular, but top notch food.. Make reservations ahead of time; it gets crowded.
 
 [Yelp - Izakaya Gaku](https://www.yelp.com/biz/sushi-izakaya-gaku-honolulu-2)
 
-#### Japanese Food: Yohei
+#### Japanese Food: Yohei (Honolulu)
 
 Small japanese sushi restaurant by a canal in Honolulu. Make reservations, this place fills up fast.
 
 [Yelp -Yohei](https://www.yelp.com/biz/yohei-sushi-restaurant-honolulu)
 
-#### Udon: Marukame Udon (cheap but good.  Long lines)
+#### Udon: Marukame Udon (Downtown Honolulu)
 
-https://www.yelp.com/biz/marukame-udon-honolulu
+They have a sister store in Waikiki that has long lines. This one gets crowded but the lines are tolerable.
 
-Best Brunch buffet on weekends: Halekulani Brunch kinda expensive tho.
-http://www.halekulani.com/dining/
+Good tempura, and the cold Bukkake Udon is the best udon by far.
 
-Rainbow Drive In - famous plate lunches near waikiki
-http://www.rainbowdrivein.com/
-This is where obama ate when he came here
+[Yelp - Marukame Udon](https://www.yelp.com/biz/marukame-udon-honolulu)
+
+#### Halekulani Brunch (Waikiki)
+
+Best brunch buffet on the island. Sundays only. Expensive, but worth it if you can put food away. Make reservations and ask to sit by the beach.
+
+#### Korean Food : Sorabol (Honolulu)
+
+Ask for the Kal-Bi Chim (stewed kal-bi). Overall solid korean food at a restaurant that's open 24/7.
+
+[Yelp - Sorobol](http://www.yelp.com/biz/sorabol-honolulu)
+
+[Halekulani Sunday Brunch](https://www.halekulani.com/dining/sunday-brunch)
+
+#### Rainbow Drive In - famous plate lunches (Waikiki)
+
+This is where Obama eats when he comes to visit. Nostalgic Hawaiian plate lunches. I'm not a huge fan myself, but this is a landmark.
+
+[Rainbow Drive In](http://www.rainbowdrivein.com/)
