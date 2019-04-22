@@ -12,9 +12,23 @@ One of the prettiest beaches on the island. You'll need a car to get there from 
 
 #### Waikiki Wall
 
-Great place to just hang out and people watch or look at fish (bring goggles) or do some easy, stress free bodyboarding.
+Great place to just hang out and people watch or look at fish (bring goggles or a snorkel set) or do some easy, stress free bodyboarding. Watch out for the reef and keep your feet up when you're swimming out, it's sharp and will cut you.
 
 * [Hawaiian Culture Stories - Waikiki Walls](http://www.hawaiian-culture-stories.com/waikiki-walls.html)
+
+#### Waimea Bay
+
+Great to go when the North Shore has no waves. Stay away if you're not experienced when the waves are big.
+
+* [Best of Oahu - Waimea Bay](https://www.best-of-oahu.com/waimea-bay.html)
+
+#### Makapuu
+
+An absolutely tranquil beach on the south east side of the island with a completely different vibe from Waikiki or the North Shore. There can be some dangerous shore breaks and currents, but warning signs will be posted if this is a problem.
+
+Great for a picnic or relaxing.
+
+* [Best of Oahu - Makapuu Beach](https://www.best-of-oahu.com/makapuu-beach.html)
 
 ### Snorkeling
 
@@ -22,7 +36,14 @@ Great place to just hang out and people watch or look at fish (bring goggles) or
 
 Best snorkeling spot on the island. You need to get a snorkel rental before going. The left side, which is an enclosed area is nice, but the best stuff is to the right, where the cove opens up to the ocean.
 
-Also, check the waves. Since it's on the north shore, large waves could get you an involuntary ride to the hospital.
+Also, check the waves. Since it's on the north shore, large waves could get you an involuntary ride to the hospital. If there are other folks out snorkeling you should be fine. Don't go out alone.
+
+Also make sure to get some baby shampoo to keep the mask lens from fogging up. Here's what to do:
+
+1. Squeeze a small drop on to your finger and put a very light coat of baby shampoo on the inside of the mask.
+1. Dip the mask quickly into water, just enough to get the inside of the glass/plastic wet.
+1. Shake out the excess water.
+1. Reapply and repeat if it starts to get fogged up again.
 
 * [Hawaii snorkeling guide](http://www.hawaiisnorkelingguide.com/sharks_cove.html)
 
@@ -30,31 +51,23 @@ Also, check the waves. Since it's on the north shore, large waves could get you 
 
 #### Hanauma Bay
 
-A bit far from Waikiki, but pretty cool for snorkeling. Lots of tourists. They have rentals there, but you have to watch a 10 min video telling you to not feed the fish.  And there's often a long line to get in.
+A bit far from Waikiki, but pretty cool for snorkeling. Lots of tourists. They have rentals there, but you have to watch a 10 min video telling you to not feed the fish.  And there's often a long line to get in so go early. If you don't want to pay for parking or the lot is full, there's a private road before the parking lot that you can park on. You'll get a good calf workout walking up the hill though.
 
-The best thing to do is to go out past the reef into the open area of the bay, past the *danger: strong currents* buoys. Do not go alone! It's amazing as you get farther out. Do not do this unless you're comfortable being out in the open ocean. Follow the cables along the bottom of the sea floor. Don't go too far out though - if there are no other people around, you probably shouldn't be out there either.
+The best thing to do is to go out past the reef into the open area of the bay, past the *danger: strong currents* buoys. Do not go alone! It's amazing as you get farther out. Do not do this unless you're comfortable being out in the open ocean. Follow the large cables along the bottom of the sea floor. Don't go too far out though - if there are no other people around, you probably shouldn't be out there either unless you're familiar with the area.
 
 * [Yelp](https://www.yelp.com/biz/hanauma-bay-nature-preserve-honolulu-4)
 
-### Surf Spots
-
-During the winter, the North Shore is in season for waves.  Check this site for the surf forecast: https://www.surfnewsnetwork.com/
-
-It's always fun to check out when it's big (anything 10+).  If you decide to go, allocate a decent amount of time since it takes an hour to drive to the North Shore from Waikiki.
-
-I love the north shore.  If you go on a small day it's pretty fun to swim there.  Just check to make sure others are swimming or you may get a free trip on a jetski.
-
-Best beaches on the North shore:
-Waimea Bay
-Ehukai (Pipeline) beach park
-Sunset beach
-Sandys
-Makapuu
-
 ### Shaved Ice
 
-Matsumotos (North Shore) https://www.yelp.com/biz/matsumoto-shave-ice-haleiwa-10
-Waiola (Honolulu) https://www.yelp.com/biz/waiola-shave-ice-honolulu
+#### Matsumotos (North Shore)
+
+My favorite shave ice on the island. Great after a swim on the North Shore. Be ready for a line though.
+
+* [Yelp - Matsumotos](https://www.yelp.com/biz/matsumoto-shave-ice-haleiwa-10)
+
+#### Waiola (Honolulu)
+
+* [Yelp - Waiola](https://www.yelp.com/biz/waiola-shave-ice-honolulu)
 
 ### Hiking
 
