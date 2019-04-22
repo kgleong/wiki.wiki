@@ -77,25 +77,37 @@ One of the most magical hikes on the island. Difficult 6+ mile hike, so start ea
 
 [All Trails - Lanipo](https://www.alltrails.com/trail/hawaii/oahu/mauumae-trail-lanipo-trail)
 
-#### Kokohead
+#### Kokohead (Honolulu)
 
-#### DiamondHead Hike
+// TODO: Finish this
+
+[Best of Oahu](https://www.best-of-oahu.com/koko-crater-trail.html)
+
+#### DiamondHead Hike (Waikiki)
 
 Crowded, but a safe hike with some elevation. Great view of Waikiki and the surrounding beaches. Park near residential streets near the base of the mountain to avoid the crowds.
 
 [Hawaii State Parks - Diamondhead](http://www.hawaiistateparks.org/parks/oahu/index.cfm?park_id=15)
 
-Manoa Falls - easy hike and short. waterfall at the end.
-http://www.hawaiiweb.com/html/hiking/manoa_falls_trail.html
+#### Manoa Falls (Honolulu)
 
-Makapuu Lighthouse - pretty short and on a paved road
-http://www.hawaiiweb.com/html/hiking/makapuu_lighthouse_trail.html
+// TODO: Finish this
+easy hike and short. waterfall at the end.
+
+[Hawaii web - Manoa Falls](http://www.hawaiiweb.com/html/hiking/manoa_falls_trail.html)
+
+##### Makapuu Lighthouse (East side)
+
+// TODO: Finish this
+pretty short and on a paved road
+
+[Hawaii web - Makapuu Lighthouse](http://www.hawaiiweb.com/html/hiking/makapuu_lighthouse_trail.html)
 
 ### Restaurants
 
 Listed in order of how much I like each restaurant.
 
-#### Taniokas
+#### #1: Taniokas
 
 This is my favorite eating destination on the island. The poke is amazing. Some must eats:
 
