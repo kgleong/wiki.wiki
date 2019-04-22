@@ -47,7 +47,7 @@ Also make sure to get some baby shampoo to keep the mask lens from fogging up. H
 
 * [Hawaii snorkeling guide](http://www.hawaiisnorkelingguide.com/sharks_cove.html)
 
-* [Yelp](https://www.yelp.com/biz/sharks-cove-haleiwa-3)
+* [Yelp - Sharks Cove](https://www.yelp.com/biz/sharks-cove-haleiwa-3)
 
 #### Hanauma Bay
 
@@ -55,7 +55,7 @@ A bit far from Waikiki, but pretty cool for snorkeling. Lots of tourists. They h
 
 The best thing to do is to go out past the reef into the open area of the bay, past the *danger: strong currents* buoys. Do not go alone! It's amazing as you get farther out. Do not do this unless you're comfortable being out in the open ocean. Follow the large cables along the bottom of the sea floor. Don't go too far out though - if there are no other people around, you probably shouldn't be out there either unless you're familiar with the area.
 
-* [Yelp](https://www.yelp.com/biz/hanauma-bay-nature-preserve-honolulu-4)
+* [Yelp - Hanauma Bay](https://www.yelp.com/biz/hanauma-bay-nature-preserve-honolulu-4)
 
 ### Shaved Ice
 
@@ -71,9 +71,11 @@ My favorite shave ice on the island. Great after a swim on the North Shore. Be r
 
 ### Hiking
 
-Lanipo
+#### Lanipo
 
-Kokohead
+One of the most magical hikes on the island.
+
+#### Kokohead
 
 DiamondHead Hike - pretty good view of Waikiki.  Good tourist spot near Waikiki.
 http://www.hawaiistateparks.org/parks/oahu/index.cfm?park_id=15
@@ -86,19 +88,39 @@ http://www.hawaiiweb.com/html/hiking/makapuu_lighthouse_trail.html
 
 ### Restaurants
 
-Taniokas
+#### Taniokas
 
-Korean Food : Sorabol
+This is my favorite eating destination on the island. The poke is amazing. Some must eats:
+
+* Boiled peanuts (I buy 10 lbs at a time since I'm crazy about these)
+* Tri-pack Poke (Spicy Tuna, Octopus, Marlin). Poke on top of sushi rice. Premade in the refridgerated section. Delicious.
+* Poke
+* Fried Chicken
+* Furikake Spam Musubi
+
+This place is a bit pricier than other competitors but worth it.
+
+[Yelp - Taniokas](https://www.yelp.com/biz/taniokas-seafoods-and-catering-waipahu)
+
+#### Korean Food : Sorabol
+
 http://www.yelp.com/biz/sorabol-honolulu
 
-Japanese Food: Izakaya Gaku (pricey and popular. Make reservations)
-https://www.yelp.com/biz/sushi-izakaya-gaku-honolulu-2
+#### Japanese Food: Izakaya Gaku
 
-Udon: Marukame Udon (cheap but good.  Long lines)
+Pricey and popular, but top notch food.. Make reservations ahead of time; it gets crowded.
+
+[Yelp - Izakaya Gaku](https://www.yelp.com/biz/sushi-izakaya-gaku-honolulu-2)
+
+#### Japanese Food: Yohei
+
+Small japanese sushi restaurant by a canal in Honolulu. Make reservations, this place fills up fast.
+
+[Yelp -Yohei](https://www.yelp.com/biz/yohei-sushi-restaurant-honolulu)
+
+#### Udon: Marukame Udon (cheap but good.  Long lines)
+
 https://www.yelp.com/biz/marukame-udon-honolulu
-
-Poke: Onos
-https://www.yelp.com/biz/ono-seafood-honolulu
 
 Best Brunch buffet on weekends: Halekulani Brunch kinda expensive tho.
 http://www.halekulani.com/dining/
