@@ -71,14 +71,19 @@ My favorite shave ice on the island. Great after a swim on the North Shore. Be r
 
 ### Hiking
 
-#### Lanipo
+#### Lanipo (Honolulu)
 
-One of the most magical hikes on the island.
+One of the most magical hikes on the island. Difficult 6+ mile hike, so start early. Great view of one of the best valleys on Oahu.
+
+[All Trails - Lanipo](https://www.alltrails.com/trail/hawaii/oahu/mauumae-trail-lanipo-trail)
 
 #### Kokohead
 
-DiamondHead Hike - pretty good view of Waikiki.  Good tourist spot near Waikiki.
-http://www.hawaiistateparks.org/parks/oahu/index.cfm?park_id=15
+#### DiamondHead Hike
+
+Crowded, but a safe hike with some elevation. Great view of Waikiki and the surrounding beaches. Park near residential streets near the base of the mountain to avoid the crowds.
+
+[Hawaii State Parks - Diamondhead](http://www.hawaiistateparks.org/parks/oahu/index.cfm?park_id=15)
 
 Manoa Falls - easy hike and short. waterfall at the end.
 http://www.hawaiiweb.com/html/hiking/manoa_falls_trail.html
